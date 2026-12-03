@@ -1,0 +1,14 @@
+:root{--lemon:#FFF21A;--char:#171717;--lav:#A66BFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,-apple-system,sans-serif;color:var(--char);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
+.hero{background:var(--lemon);padding:72px 24px 64px;text-align:center}
+.hero img{height:56px}
+.hero h1{font-size:30px;font-weight:700;margin-top:24px;letter-spacing:-.5px}
+.hero p{opacity:.7;margin-top:8px}
+main{max-width:640px;margin:0 auto;padding:48px 24px 80px}
+h2{font-size:20px;margin:36px 0 10px}
+h2:first-child{margin-top:0}
+ul{margin-left:20px}li{margin:4px 0}
+.dot{color:var(--lav)}
+a{color:var(--char)}
+footer{text-align:center;font-size:13px;opacity:.5;padding:0 24px 48px}
